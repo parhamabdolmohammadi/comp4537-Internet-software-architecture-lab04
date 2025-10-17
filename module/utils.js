@@ -1,6 +1,10 @@
 
-function getDate() {
-    return new Date();
+class DateUtils {
+    static getDate() {
+        return new Date();
+    }
 }
 
-module.exports = { getDate };
+module.exports = DateUtils;
+
+
