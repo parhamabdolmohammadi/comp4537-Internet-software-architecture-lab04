@@ -13,8 +13,7 @@ const POST_MESSAGES = {
 
 
 const GET_MESSAGES = {
-GREETING: "Hello %NAME%, What a beautiful day. Server current date and time is",
-
+  GREETING: "Hello %NAME%, What a beautiful day. Server current date and time is",
   HELLO_WORLD: '<h1>Hello, World!</h1>',
   GREETING_TEMPLATE: (message, date) => `<h1 style="color:blue">${message} ${date}</h1>`
 };
